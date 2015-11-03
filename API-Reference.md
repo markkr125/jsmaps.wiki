@@ -34,6 +34,7 @@ var map = jsMaps.api.init('#map','native',{
 });
 ```
 ##### Reference #####
-* [Options](jsMaps.api.init#Options)
-* [Methods](jsMaps.api.init#Methods)
-* [Properties](jsMaps.api.init#Properties)
+* [Options](jsMaps.api.init#options)
+* [Events](jsMaps.api.init#events)
+* [Methods](jsMaps.api.init#methods)
+* [Properties](jsMaps.api.init#properties)
