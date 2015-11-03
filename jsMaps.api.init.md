@@ -1,10 +1,20 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.init**
 
 ##### *** Work in progress *** #####
-# jsMaps.api.init (HTMLElement|Selector id, options, additional_options) #
+# jsMaps.api.init #
 Creates a new map inside of the given HTML container, which is typically a DIV element.
 
-### [Options](jsMaps.api.init#Options)  
+## Constructor Details ##
+##### jsMaps.api.init (HTMLElement|Selector id, options, additional_options) #####
+###### Parameters: ######
+| Name        | Description           |
+| ------------|:-------------|
+| HTMLElement&#124;Selector id      | Html element or a selector of an element into which the map will be generated| 
+| options      | API Options, as documented bellow      | 
+| additional_options | Backend specific options, see bellow | 
+
+
+## Options
 * [center](jsMaps.api.init#Options) - Set the map center, mandatory for most backends.
 * [zoom](jsMaps.api.init#Options) - Set the map zoom level, mandatory for most backends.
 * [mouse_scroll](jsMaps.api.init#Options) - Toggle mouse scroll state.
@@ -13,7 +23,7 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 * [map_type](jsMaps.api.init#Options) - Show/hide map type selection menu.
 * [street_view](jsMaps.api.init#Options) - Toggle mouse scroll state, has limited backend supported.
 
-### [Methods](jsMaps.api.init#Methods)  
+## Methods
 * [getCenter](jsMaps.api.init#Methods.getCenter) - Get the current map center.
 * [setCenter](jsMaps.api.init#Methods.setCenter) - Update the map center.
 * [getBounds](jsMaps.api.init#Methods.getBounds) - Get the current map bounds
@@ -21,10 +31,10 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 * [setZoom](jsMaps.api.init#Methods.setZoom) - Update the map zoom level.
 * [fitBounds](jsMaps.api.init#Methods.fitBounds) - Sets the map to contain the given bounds.
 
-### [Properties](jsMaps.api.init#Properties)  
+## Properties
 * [object](jsMaps.api.init#Properties.object) - Contains the backed's raw object, for example google's own class that is used this mapping api.
 
-### [Events](jsMaps.api.init#Events)  
+## Events
 * [bounds_changed](jsMaps.api.init#Events.bounds_changed) - This event is fired when the map bounds have changed.
 * [center_changed](jsMaps.api.init#Events.center_changed) - This event is fired when the map center changes.
 * [click](jsMaps.api.init#Events.click) - This event is fired when the user clicks on the map.
