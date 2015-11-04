@@ -2,7 +2,19 @@
 
 # jsMaps.api.init #
 Creates a new map inside of the given HTML container, which is typically a DIV element.
-
+##### Example:
+```javascript
+jsMaps.loader(function (){
+// Initialize the map on the "map" div with a given center and zoom
+var map = jsMaps.api.init('#map','supplier',{
+  center: {
+    latitude: float,
+    longitude: float
+  },
+  zoom: int
+  });
+});
+```
 ## Constructor Details ##
 #### jsMaps.api.init (HTMLElement|Selector id, options, additional_options)
 ##### HTMLElement&#124;Selector id 
