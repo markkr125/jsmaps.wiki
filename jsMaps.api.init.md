@@ -13,44 +13,74 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 | options      | API Options, as documented bellow      | 
 | additional_options | Backend specific options, see bellow | 
 
-
 ## Options
-* [center](jsMaps.api.init#Options) - Set the map center, mandatory for most backends.
-* [zoom](jsMaps.api.init#Options) - Set the map zoom level, mandatory for most backends.
-* [mouse_scroll](jsMaps.api.init#Options) - Toggle mouse scroll state.
-* [zoom_control](jsMaps.api.init#Options) - Show/hide zoom ui.
-* [scale_control](jsMaps.api.init#Options) - Show/hide scale bar.
-* [map_type](jsMaps.api.init#Options) - Show/hide map type selection menu.
-* [street_view](jsMaps.api.init#Options) - Toggle mouse scroll state, has limited backend supported.
+#### center
+The initial center of the map, default is {latitude: 32.078930, longitude: 34.773241}
+#### zoom 
+The initial zoom level of the map, default is 0, maximum number depends on the backed used.
+#### mouse_scroll
+Toggle mouse scroll state.
+#### zoom_control 
+Show/hide zoom ui.
+#### scale_control
+Show/hide scale bar.
+#### map_type
+Show/hide map type selection menu.
+#### street_view
+Toggle mouse scroll state, has limited backend supported.
 
 ## Methods
-* [getCenter](jsMaps.api.init#Methods.getCenter) - Get the current map center.
-* [setCenter](jsMaps.api.init#Methods.setCenter) - Update the map center.
-* [getBounds](jsMaps.api.init#Methods.getBounds) - Get the current map bounds
-* [getZoom](jsMaps.api.init#Methods.getZoom) - Get the current map zoom level.
-* [setZoom](jsMaps.api.init#Methods.setZoom) - Update the map zoom level.
-* [fitBounds](jsMaps.api.init#Methods.fitBounds) - Sets the map to contain the given bounds.
+#### getCenter() : {lat: map.lat, lng: map.lng}
+Get the current map center.
+#### setCenter(lat, lng)
+Update the map center.
+#### getBounds(lat, lng) : {[jsMaps.BoundsStructure](jsMaps.BoundsStructure)}
+Get the current bounding rect for the current map view.
+#### getZoom()
+This method returns current zoom level.
+#### setZoom(number)
+Update the zoom level.
+#### fitBounds([jsMaps.BoundsStructure](jsMaps.BoundsStructure))  
+Sets the map to contain the given bounds.
 
 ## Properties
-* [object](jsMaps.api.init#Properties.object) - Contains the backed's raw object, for example google's own class that is used this mapping api.
+#### object
+Contains the backed's raw object, for example google's own class that is used this mapping api.
 
 ## Events
-* [bounds_changed](jsMaps.api.init#Events.bounds_changed) - This event is fired when the map bounds have changed.
-* [center_changed](jsMaps.api.init#Events.center_changed) - This event is fired when the map center changes.
-* [click](jsMaps.api.init#Events.click) - This event is fired when the user clicks on the map.
-* [dblclick](jsMaps.api.init#Events.dblclick) - This event is fired when the user double-clicks on the map.
-* [drag](jsMaps.api.init#Events.drag) - This event is repeatedly fired while the user drags the map.
-* [dragend](jsMaps.api.init#Events.dragend) - This event is fired when the user stops dragging the map.
-* [idle](jsMaps.api.init#Events.idle) - This event is fired when the map becomes idle after dragging or zooming.
-* [dragstart](jsMaps.api.init#Events.dragstart) - This event is fired when the user starts dragging the map.
-* [maptypeid_changed](jsMaps.api.init#Events.maptypeid_changed) - This event is fired when the map type changes.
-* [mousemove](jsMaps.api.init#Events.mousemove) - This event is fired whenever the user's mouse moves over the map container.
-* [mouseout](jsMaps.api.init#Events.mouseout) - This event is fired when the user's mouse exits the map container.
-* [mouseover](jsMaps.api.init#Events.mouseover) - This event is fired when the user's mouse enters the map container.
-* [rightclick](jsMaps.api.init#Events.rightclick) - This event is fired when the DOM contextmenu event is fired on the map container.
-* [tilesloaded](jsMaps.api.init#Events.tilesloaded) - This event is fired when the visible tiles have finished loading.
-* [tilt_changed](jsMaps.api.init#Events.tilt_changed) - 
+#### bounds_changed
+This event is fired when the map bounds have changed.
+#### center_changed
+This event is fired when the map center changes.
+#### click
+This event is fired when the user clicks on the map.
+#### dblclick
+This event is fired when the user double-clicks on the map.
+#### drag
+This event is repeatedly fired while the user drags the map.
+#### dragend
+This event is fired when the user stops dragging the map.
+#### idle
+This event is fired when the map becomes idle after dragging or zooming.
+#### dragstart
+This event is fired when the user starts dragging the map.
+#### maptypeid_changed
+This event is fired when the map type changes.
+#### mousemove
+This event is fired whenever the user's mouse moves over the map container.
+#### mouseout
+This event is fired when the user's mouse exits the map container.
+#### mouseover
+This event is fired when the user's mouse enters the map container.
+#### rightclick
+This event is fired when the DOM contextmenu event is fired on the map container.
+#### tilesloaded
+This event is fired when the visible tiles have finished loading.
+#### tilt_changed
 This event is fired when the map tilt changes.
-* [zoom_changed](jsMaps.api.init#Events.zoom_changed) - This event is fired when the map zoom level changes.
-* [mouseup](jsMaps.api.init#Events.mouseup) - This event is fired when the user releases the mouse button on the map.
-* [mousedown](jsMaps.api.init#Events.mousedown) - This event is fired when the user pushes the mouse button on the map.
+#### zoom_changed
+This event is fired when the map zoom level changes.
+#### mouseup
+This event is fired when the user releases the mouse button on the map.
+#### mousedown
+This event is fired when the user pushes the mouse button on the map.
