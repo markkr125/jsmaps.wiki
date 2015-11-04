@@ -28,7 +28,7 @@ Backend specific options.
 
 ###### Available additional options:
 ####### Google backend
-Additional options can be used to overwrite Google map constructor options, including that are not supported by this api.
+Additional options can be used to overwrite Google map constructor options, including options that are not visible to jsmaps api.
 
 *Example:*
 ```javascript
