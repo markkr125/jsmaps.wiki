@@ -18,7 +18,7 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 
 ##### Reference #####
 * [Constructor](jsMaps.api.init#constructor-details)
-* [Options](jsMaps.api.init#options)
+* [Options](jsMaps.api.init#options-1)
 * [Events](jsMaps.api.init#events)
 * [Methods](jsMaps.api.init#methods)
 * [Properties](jsMaps.api.init#properties)
