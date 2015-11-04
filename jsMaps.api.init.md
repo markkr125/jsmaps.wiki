@@ -62,7 +62,7 @@ var map = jsMaps.api.init('#map','native',{
 ```
 ## Options
 #### center
-The initial center of the map, default is {latitude: 32.078930, longitude: 34.773241}
+The initial center of the map, accepts the following format {latitude: 0.00, longitude: 0.00}
 #### zoom 
 The initial zoom level of the map, default is 0, maximum number depends on the backed used.
 #### mouse_scroll
