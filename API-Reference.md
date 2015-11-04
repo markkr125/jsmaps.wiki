@@ -14,7 +14,7 @@ This is similar to using Jquery's [$( document ).ready()](https://learn.jquery.c
 
 ## Core Functions ##
 ### [jsMaps.api.init](jsMaps.api.init) (HTMLElement|Selector id, options, additional_options)  ###
-The map core function, it creates a new map inside of the given HTML container.
+Creates a new map inside of the given HTML container, which is typically a DIV element.
 
 ##### Example #####
 ```javascript
