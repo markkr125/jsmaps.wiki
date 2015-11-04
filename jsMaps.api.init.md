@@ -62,18 +62,25 @@ var map = jsMaps.api.init('#map','native',{
 ```
 ## Options
 #### center
-The initial center of the map, accepts the following format {latitude: 0.00, longitude: 0.00}
-#### zoom 
+*(object)*
+The initial center of the map, accepts the following format {latitude: float, longitude: float}
+#### zoom
+*(float)*
 The initial zoom level of the map, default is 0, maximum number depends on the backed used.
 #### mouse_scroll
+*(Boolean)*
 Toggle mouse scroll state.
 #### zoom_control 
+*(Boolean)*
 Show/hide zoom ui.
 #### scale_control
+*(Boolean)*
 Show/hide scale bar.
 #### map_type
+*(Boolean)*
 Show/hide map type selection menu.
 #### street_view
+*(Boolean)*
 Toggle mouse scroll state, has limited backend supported.
 
 ## Methods
