@@ -1,18 +1,53 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.init**
 
-##### *** Work in progress *** #####
 # jsMaps.api.init #
 Creates a new map inside of the given HTML container, which is typically a DIV element.
 
 ## Constructor Details ##
-##### jsMaps.api.init (HTMLElement|Selector id, options, additional_options) #####
-###### Parameters: ######
-| Name        | Description           |
-| ------------|:-------------|
-| HTMLElement&#124;Selector id      | Html element or a selector of an element into which the map will be generated| 
-| options      | API Options, as documented bellow      | 
-| additional_options | Backend specific options, see bellow | 
+#### jsMaps.api.init (HTMLElement|Selector id, options, additional_options)
+##### HTMLElement&#124;Selector id 
+Html element or a selector of an element into which the map will be generated
 
+##### options
+API Options, as documented [bellow](#options).
+
+##### additional_options
+Backend specific options.
+
+###### Available additional options:
+####### Google backend
+Additional options can be used to overwrite Google map constructor options, including that are not supported by this api.
+
+*Example:*
+```javascript
+jsMaps.api.init('#map', 'google', {
+    center: {
+        latitude: 32.078930,
+        longitude: 34.773241,
+    zoom: 14
+  },
+  {keyboardShortcuts: true,maxZoom: 15}
+};                 
+```
+####### Native backend
+The Native backend requires defining a tile server, any tile server that provides 256x256 tiles can be used.
+
+*Example:*
+```javascript
+// Set the tiles server, this is a requirement fro the "native" backend.
+// You can add as many tile servers as you want, they will be displayed as list of map type for the user to select.
+var tiles = new jsMaps.Native.Tiles();
+tiles.addTileLayer("http://{s}.tile.osm.org/{z}/{x}/{y}.png",['a','b','c'],'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.','OpenStreetMap');
+
+// Initialize the map on the "map" div with a given center and zoom
+var map = jsMaps.api.init('#map','native',{
+  center: {
+    latitude: 32.078930,
+    longitude: 34.773241
+  },
+  zoom: 15
+  },tiles);
+```
 ## Options
 #### center
 The initial center of the map, default is {latitude: 32.078930, longitude: 34.773241}
