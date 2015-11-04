@@ -9,7 +9,7 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 Html element or a selector of an element into which the map will be generated
 
 ##### options
-API Options, as documented [bellow](#options).
+API Options, as documented [bellow](jsMaps.api.init#options).
 
 ##### additional_options
 Backend specific options.
