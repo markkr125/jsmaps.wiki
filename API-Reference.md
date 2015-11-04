@@ -17,6 +17,7 @@ This is similar to using Jquery's [$( document ).ready()](https://learn.jquery.c
 Creates a new map inside of the given HTML container, which is typically a DIV element.
 
 ##### Reference #####
+* [Constructor](jsMaps.api.init#constructor-details)
 * [Options](jsMaps.api.init#options)
 * [Events](jsMaps.api.init#events)
 * [Methods](jsMaps.api.init#methods)
