@@ -26,4 +26,5 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 ### [jsMaps.api.attach_event](jsMaps.api.attach_event) (element,event,fn,once)  ###
 This method allows to listen for specific event triggered by the map element/object.
 
-
+##### Reference #####
+* [Constructor](jsMaps.api.init#constructor-details)
