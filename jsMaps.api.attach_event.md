@@ -24,7 +24,7 @@ var map = jsMaps.api.init('#map','supplier',{
 ## Constructor Details ##
 #### jsMaps.api.attach_event (object,event,fn,once) #
 ##### object 
-*(object)* An instance of a map object.
+*(object)* An instance of a map object (includes markers,info windows and vectors).
 ##### event 
 *(string)* Name of the event to trigger.
 ##### fn 
