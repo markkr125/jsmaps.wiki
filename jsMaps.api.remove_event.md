@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.remove_event**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Events|API Reference#events]] ▸ **jsMaps.api.remove_event**
 
 # jsMaps.api.remove_event #
 Removes all listeners for the given event for the given instance.
