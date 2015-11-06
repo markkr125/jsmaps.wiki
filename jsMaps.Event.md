@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ [[jsMaps.api.attach_event]] ▸ **jsMaps.Event**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Events|API Reference#events]] ▸ [[jsMaps.api.attach_event]] ▸ **jsMaps.Event**
 
 # jsMaps.Event #
 This object is returned on the first parameter of an event call back function.
