@@ -29,4 +29,3 @@ Adds the given listener function to the given event name for the given object in
 ##### Reference #####
 * [Constructor](jsMaps.api.attach_event#constructor-details)
 * [Event callback object](jsMaps.Event)
-* [List of available events](jsMaps.api.attach_event#list-of-available-events)
