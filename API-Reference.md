@@ -28,3 +28,4 @@ This method allows to listen for specific event triggered by the map object.
 
 ##### Reference #####
 * [Constructor](jsMaps.api.attach_event#constructor-details)
+* [Event callback object](jsMaps.api.attach_event#event-callback-object)
