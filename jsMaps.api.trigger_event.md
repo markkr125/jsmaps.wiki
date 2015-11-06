@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ [[Events|API Reference#core-functions]] ▸ **jsMaps.api.trigger_event**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Events|API Reference#events]] ▸ **jsMaps.api.trigger_event**
 
 # jsMaps.api.trigger_event #
 Triggers an event on a given object.
