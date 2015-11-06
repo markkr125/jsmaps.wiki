@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.attach_event**
 
 # jsMaps.api.attach_event #
-Adds the given listener function to the given event name for the given object instance. Returns an identifier for this listener that can be used with [jsMaps.api.remove_event](jsMaps.api.remove_event).
+Adds the given listener function to the given event name for the given object instance. Returns an identifier for this listener that can be used with [[jsMaps.api.remove_event]].
 
 ##### Example
 ```javascript
@@ -28,7 +28,7 @@ var map = jsMaps.api.init('#map','supplier',{
 ##### event 
 *(string)* Name of the event to trigger.
 ##### fn 
-*(function)* Callback function that will be called when the event is triggered. The first parameter will be an instance of [jsMaps.Event](jsMaps.Event).
+*(function)* Callback function that will be called when the event is triggered. The first parameter will be an instance of [[jsMaps.Event]].
 
 ##### once
 *(Boolean)*  The event will be caught only once and then handler removes itself.
