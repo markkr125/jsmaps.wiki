@@ -16,9 +16,32 @@ var map = jsMaps.api.init('#map','supplier',{
 });
 ```
 ## Constructor Details ##
-#### jsMaps.api.init (HTMLElement|Selector id, options, [additional_options])
+#### jsMaps.api.init (HTMLElement|Selector id, supplier, options, [additional_options])
 ##### HTMLElement&#124;Selector id 
 Html element or a selector of an element into which the map will be generated
+
+##### supplier
+Mapping supplier to use.
+###### Available suppliers:
+####### native
+Requires no external JavaScript libraries, but it requires a working tiles server that provides 256x256 map tiles.
+####### google
+Supported API: [Google v3](https://developers.google.com/maps/)
+####### here
+Requires setting an app-id and app-code before initializing the map.
+```javascript
+jsMaps.config.here.app_id = 'here-app-id';
+jsMaps.config.here.app_code = 'here-app-code';
+```
+[Here Maps Home Page](https://developer.here.com/) 
+####### bing
+Requires an application key  before initializing the map..
+```javascript
+jsMaps.config.bing.key = 'your-bing-key';
+```
+[Bing Maps Home Page](https://msdn.microsoft.com/en-us/library/dd877180.aspx)
+####### yandex
+Supported API: [Yandex Maps v2.1](https://tech.yandex.com/maps/)
 
 ##### options
 API Options, as documented [bellow](#options-1).
