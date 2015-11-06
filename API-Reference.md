@@ -15,13 +15,19 @@ This is similar to using Jquery's [$( document ).ready()](https://learn.jquery.c
 ## Core Functions ##
 ### [[jsMaps.api.init]] (HTMLElement|Selector id, supplier, options, additional_options)  ###
 Creates a new map inside of the given HTML container, which is typically a DIV element.
-
 ##### Reference #####
 * [[Constructor|jsMaps.api.init#constructor-details]]
 * [[Options|jsMaps.api.init#options-1]]
 * [[Events|jsMaps.api.init#events]]
 * [[Methods|jsMaps.api.init#methods]]
 * [[Properties|jsMaps.api.init#properties]]
+
+### [[jsMaps.api.bounds]] ([ [[jsMaps.api.init]] ])  ###
+This object represents a rectangle in geographical area, this area is defined by four geographical coordinates two (left, right) longitudes and two (top, bottom) latitudes.
+##### Reference #####
+* [[Constructor|jsMaps.api.bounds#constructor-details]]
+* [[Methods|jsMaps.api.bounds#methods]]
+* [[Properties|jsMaps.api.bounds#properties]]
 
 ## Events ##
 ### [[jsMaps.api.attach_event]] (object,event,fn,once)  ###
