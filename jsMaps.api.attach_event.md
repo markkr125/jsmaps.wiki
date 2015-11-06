@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.attach_event**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Events|API Reference#events]] ▸ **jsMaps.api.attach_event**
 
 # jsMaps.api.attach_event #
 Adds the given listener function to the given event name for the given object instance. Returns an identifier for this listener that can be used with [[jsMaps.api.remove_event]].
