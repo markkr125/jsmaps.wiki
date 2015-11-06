@@ -12,7 +12,7 @@ jsMaps.loader(function (){
 ```
 This is similar to using Jquery's [$( document ).ready()](https://learn.jquery.com/using-jquery-core/document-ready/).
 
-## Core Functions ##
+## Core Function ##
 ### [[jsMaps.api.init]] (HTMLElement|Selector id, supplier, options, additional_options)  ###
 Creates a new map inside of the given HTML container, which is typically a DIV element.
 
@@ -23,6 +23,7 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 * [[Methods|jsMaps.api.init#methods]]
 * [[Properties|jsMaps.api.init#properties]]
 
+## Events ##
 ### [[jsMaps.api.attach_event]] (object,event,fn,once)  ###
 Adds the given listener function to the given event name for the given object instance. Returns an identifier for this listener that can be used with [[jsMaps.api.remove_event]].
 
