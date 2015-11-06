@@ -53,9 +53,9 @@ map.fitBounds(bounds);
 });
 ```
 ## Constructor Details ##
-#### jsMaps.api.bounds ([[map](jsMaps.api.init)]) #
+#### jsMaps.api.bounds ([[[jsMaps.api.init]]]) #
 ##### map *(optional)*
-An instance of [jsMaps.api.init](jsMaps.api.init), if this parameter is set, the the map bound will be imported ito this object.
+An instance of [[jsMaps.api.init]], if this parameter is set, the the map bound will be imported ito this object.
 
 ## Methods
 #### addLatLng(lat, lng)
