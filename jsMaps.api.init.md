@@ -16,7 +16,7 @@ var map = jsMaps.api.init('#map','supplier',{
 });
 ```
 ## Constructor Details ##
-#### jsMaps.api.init (HTMLElement|Selector id, options, additional_options)
+#### jsMaps.api.init (HTMLElement|Selector id, options, [additional_options])
 ##### HTMLElement&#124;Selector id 
 Html element or a selector of an element into which the map will be generated
 
@@ -24,7 +24,7 @@ Html element or a selector of an element into which the map will be generated
 API Options, as documented [bellow](#options-1).
 
 ##### additional_options
-Backend specific options.
+Backend specific options, optional for most backends.
 
 ###### Available additional options:
 ####### Google backend
