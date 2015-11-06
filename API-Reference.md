@@ -36,7 +36,7 @@ Removes all listeners for the given event for the given instance.
 ##### Reference #####
 * [[Constructor|jsMaps.api.remove_event#constructor-details]]
 
-### [[jsMaps.api.trigger_event]] (element,eventName)  ###
+### [[jsMaps.api.trigger_event]] (object,eventName)  ###
 Triggers an event on a given object.
 
 ##### Reference #####
