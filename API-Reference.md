@@ -29,3 +29,9 @@ Adds the given listener function to the given event name for the given object in
 ##### Reference #####
 * [[Constructor|jsMaps.api.attach_event#constructor-details]]
 * [[Event callback object|jsMaps.Event]]
+
+### [[jsMaps.api.remove_event]] (object,eventObject)  ###
+Removes all listeners for the given event for the given instance.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.remove_event#constructor-details]]
