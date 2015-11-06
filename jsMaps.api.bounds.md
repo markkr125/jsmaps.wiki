@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ **jsMaps.api.bounds**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Core Functions|API Reference#core-functions]] ▸ **jsMaps.api.bounds**
 
 # jsMaps.api.bounds #
 This object represents a rectangle in geographical area, this area is defined by four geographical coordinates two (left, right) longitudes and two (top, bottom) latitudes.
