@@ -12,7 +12,7 @@ jsMaps.loader(function (){
 ```
 This is similar to using Jquery's [$( document ).ready()](https://learn.jquery.com/using-jquery-core/document-ready/).
 
-## Core Functions ##
+## Core ##
 ### [[jsMaps.api.init]] (HTMLElement|Selector id, supplier, options, additional_options)  ###
 Creates a new map inside of the given HTML container, which is typically a DIV element.
 ##### Reference #####
