@@ -48,3 +48,15 @@ Triggers an event on a given object.
 
 ##### Reference #####
 * [[Constructor|jsMaps.api.trigger_event#constructor-details]]
+
+## Markers ##
+### [[jsMaps.api.marker]] ([[jsMaps.api.init]] ,parameters) ###
+Generate a marker on the map.
+
+
+##### Reference #####
+* [[Constructor|jsMaps.api.marker#constructor-details]]
+* [[Options|jsMaps.api.marker#options]]
+* [[Events|jsMaps.api.marker#events]]
+* [[Methods|jsMaps.api.marker#methods]]
+* [[Properties|jsMaps.api.marker#properties]]
