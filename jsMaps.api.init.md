@@ -21,7 +21,7 @@ var map = jsMaps.api.init('#map','supplier',{
 Html element or a selector of an element into which the map will be generated
 
 ##### supplier
-Mapping supplier to use.
+Mapping supplier to use, [[available values|Suppliers]].
 
 ##### options
 API Options, as documented [bellow](#options-1).
