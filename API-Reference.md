@@ -50,7 +50,7 @@ Triggers an event on a given object.
 * [[Constructor|jsMaps.api.trigger_event#constructor-details]]
 
 ## Markers ##
-### [[jsMaps.api.marker]] ([[jsMaps.api.init]] map,parameters) ###
+### [[jsMaps.api.marker]] ([[jsMaps.api.init]] map,options) ###
 Generate a marker on the map.
 
 
