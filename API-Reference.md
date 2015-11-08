@@ -22,7 +22,7 @@ Creates a new map inside of the given HTML container, which is typically a DIV e
 * [[Methods|jsMaps.api.init#methods]]
 * [[Properties|jsMaps.api.init#properties]]
 
-### [[jsMaps.api.bounds]] ([ [[jsMaps.api.init]] ])  ###
+### [[jsMaps.api.bounds]] ([ [[jsMaps.api.init]] map])  ###
 This object represents a rectangle in geographical area, this area is defined by four geographical coordinates two (left, right) longitudes and two (top, bottom) latitudes.
 ##### Reference #####
 * [[Constructor|jsMaps.api.bounds#constructor-details]]
@@ -50,7 +50,7 @@ Triggers an event on a given object.
 * [[Constructor|jsMaps.api.trigger_event#constructor-details]]
 
 ## Markers ##
-### [[jsMaps.api.marker]] ([[jsMaps.api.init]] ,parameters) ###
+### [[jsMaps.api.marker]] ([[jsMaps.api.init]] map,parameters) ###
 Generate a marker on the map.
 
 
