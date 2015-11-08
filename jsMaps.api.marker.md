@@ -46,3 +46,53 @@ API Options, as documented [bellow](#options-1).
 
 #### markerId *(optional)*
 *(string)* Unique id for the marker, can be used for identifying removing specific markers for removal. If this is not set, a random id will be generated.
+
+## Methods
+#### getPosition () : {{lat: *, lng: *}}
+Get the current marker position.
+
+#### setPosition (lat, lng)
+Change the position of the marker.
+
+#### getVisible () : {Boolean}
+Get the current visibility option.
+
+#### setVisible (variable)
+Toggle marker visibility 
+
+#### getIcon () : {string}
+Get the current marker icon.
+
+#### setIcon () 
+Change the marker icon.
+
+#### getZIndex ()
+Get zIndex position
+
+#### setZIndex (number)
+Change zIndex position
+
+#### setDraggable (flag) 
+Toggle marker draggable option.
+
+#### remove () 
+Remove the marker from the map.
+
+## Properties
+#### object
+Contains the backed's raw object, for example [google's own marker class](https://developers.google.com/maps/documentation/javascript/reference#Marker) that is used this mapping api.
+
+#### markerId
+The marker id. this is either set using the options, or generated automatically.
+
+## Events
+#### dragstart
+This event is fired when the user starts dragging the marker.
+#### drag
+This event is repeatedly fired while the user drags the marker.
+#### dragend
+This event is fired when the user stops dragging the marker.
+#### position_changed
+This event is fired when marker position changes.
+#### icon_changed
+This event is fired when marker icon changes.
