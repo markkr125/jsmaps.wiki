@@ -60,3 +60,9 @@ Generate a marker on the map.
 * [[Events|jsMaps.api.marker#events]]
 * [[Methods|jsMaps.api.marker#methods]]
 * [[Properties|jsMaps.api.marker#properties]]
+
+### [[jsMaps.api.removeMarkers]] ([[jsMaps.api.init]] map,markerIds) ###
+Remove all markers, or remove specific marker ids.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.removeMarkers#constructor-details]]
