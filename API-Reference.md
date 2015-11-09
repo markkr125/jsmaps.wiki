@@ -66,3 +66,14 @@ Remove all markers, or remove specific marker ids.
 
 ##### Reference #####
 * [[Constructor|jsMaps.api.removeMarkers#constructor-details]]
+
+## Vectors ##
+### [[jsMaps.api.polyLine]] ([[jsMaps.api.init]] map,options)  ###
+Draw a Polyline on the map.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.polyLine#constructor-details]]
+* [[Options|jsMaps.api.polyLine#options]]
+* [[Events|jsMaps.api.polyLine#events]]
+* [[Methods|jsMaps.api.polyLine#methods]]
+* [[Properties|jsMaps.api.polyLine#properties]]
