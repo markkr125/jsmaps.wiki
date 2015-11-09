@@ -96,3 +96,19 @@ This event is fired when the user stops dragging the marker.
 This event is fired when marker position changes.
 #### icon_changed
 This event is fired when marker icon changes.
+#### mousemove
+This event is fired whenever the user's mouse moves over the marker.
+#### mouseout
+This event is fired when the user's mouse exits the marker.
+#### mouseover
+This event is fired when the user's mouse enters the marker.
+#### mouseup
+This event is fired when the user releases the mouse button on the marker.
+#### mousedown
+This event is fired when the user pushes the mouse button on the marker.
+#### click
+This event is fired when the user clicks on the marker.
+#### dblclick
+This event is fired when the user double-clicks on the marker.
+#### rightclick
+This event is fired when the DOM contextmenu event is fired on the marker.
