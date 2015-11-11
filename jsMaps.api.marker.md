@@ -66,7 +66,7 @@ Get the current marker icon.
 #### setIcon () 
 Change the marker icon.
 
-#### getZIndex ()
+#### getZIndex () : {int}
 Get zIndex position
 
 #### setZIndex (number)
