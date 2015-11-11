@@ -62,3 +62,59 @@ API Options, as documented [bellow](#options-1).
 *(string)* Unique id for the polyline, can be used for identifying removing specific polylines for removal. If this is not set, a random id will be generated.
 
 ## Methods
+#### getPosition () : {[{lat: string, lng: string}]}
+Get the path of the shape.
+
+#### getVisible () : {Boolean}
+Get the current visibility option.
+
+#### setDraggable (flag) 
+If set to true, the user can drag this shape over the map.
+
+#### setEditable (editable) 
+If set to true, the user can edit this shape by dragging the control points shown at the verticals and on each segment.
+
+#### setPath (Array [{lat: string, lng: string}]) 
+Set the shape path.
+
+#### setMap ([[jsMaps.api.init]] map) 
+Renders this shape on the specified map.
+
+#### setVisible (variable)
+Toggle the shape visibility.
+
+#### removeLine ()
+Removes this shape.
+
+## Properties
+#### object
+Contains the backed's raw object, for example [google's own polyline class](https://developers.google.com/maps/documentation/javascript/reference#Polyline) that is used this mapping api.
+
+#### polyLineId
+The shape id. this is either set using the options, or generated automatically.
+
+## Events
+#### dragstart
+This event is fired when the user starts dragging the shape.
+#### drag
+This event is repeatedly fired while the user drags the shape.
+#### dragend
+This event is fired when the user stops dragging the shape.
+#### position_changed
+This event is fired when shape position changes.
+#### mousemove
+This event is fired whenever the user's mouse moves over the shape.
+#### mouseout
+This event is fired when the user's mouse exits the shape.
+#### mouseover
+This event is fired when the user's mouse enters the shape.
+#### mouseup
+This event is fired when the user releases the mouse button on the shape.
+#### mousedown
+This event is fired when the user pushes the mouse button on the shape.
+#### click
+This event is fired when the user clicks on the shape.
+#### dblclick
+This event is fired when the user double-clicks on the shape.
+#### rightclick
+This event is fired when the DOM contextmenu event is fired on the shape.
