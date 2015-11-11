@@ -77,3 +77,9 @@ Draw a Polyline on the map.
 * [[Events|jsMaps.api.polyLine#events]]
 * [[Methods|jsMaps.api.polyLine#methods]]
 * [[Properties|jsMaps.api.polyLine#properties]]
+
+### [[jsMaps.api.removePolyLine]] ([[jsMaps.api.init]] map,PolyLineIds) ###
+Remove all polyline shapes, or remove specific polyline ids.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.removePolyLine#constructor-details]]
