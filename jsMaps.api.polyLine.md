@@ -62,7 +62,7 @@ API Options, as documented [bellow](#options-1).
 *(string)* Unique id for the polyline, can be used for identifying removing specific polylines for removal. If this is not set, a random id will be generated.
 
 ## Methods
-#### getPosition () : {[{lat: string, lng: string}]}
+#### getPath () : {[{lat: string, lng: string}]}
 Get the path of the shape.
 
 #### getVisible () : {Boolean}
