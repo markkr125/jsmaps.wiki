@@ -83,3 +83,13 @@ Remove all polyline shapes, or remove specific polyline ids.
 
 ##### Reference #####
 * [[Constructor|jsMaps.api.removePolyLine#constructor-details]]
+
+### [[jsMaps.api.polygon]] ([[jsMaps.api.init]] map,options)  ###
+Draw a Polygon on the map.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.polygon#constructor-details]]
+* [[Options|jsMaps.api.polygon#options]]
+* [[Events|jsMaps.api.polygon#events]]
+* [[Methods|jsMaps.api.polygon#methods]]
+* [[Properties|jsMaps.api.polygon#properties]]
