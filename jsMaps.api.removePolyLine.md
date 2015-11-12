@@ -48,8 +48,6 @@ var map = jsMaps.api.init('#map','supplier',{
       clickable: false
   });
 
-
- // will remove all markers
  jsMaps.api.removePolyLine(map);
 });
 ```
@@ -108,4 +106,4 @@ jsMaps.loader(function (){
 An instance of [[jsMaps.api.init]].
 
 ##### PolyLineIds *optional*
-*(array)* An array of PolyLineIds Ids, leaving tis empty will delete all shapes on the map.
+*(array)* An array of PolyLine Ids, leaving this empty will delete all shapes on the map.
