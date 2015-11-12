@@ -88,7 +88,7 @@ jsMaps.loader(function (){
                 {lat:52.5166, lng:13.3833}
   ];
 
-  jsMaps.api.polyLine(mapd,{
+  jsMaps.api.polyLine(map,{
       path: line2,
       strokeColor: '#FF0000',
       strokeOpacity: 0.50,
