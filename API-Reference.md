@@ -93,3 +93,9 @@ Draw a Polygon on the map.
 * [[Events|jsMaps.api.polygon#events]]
 * [[Methods|jsMaps.api.polygon#methods]]
 * [[Properties|jsMaps.api.polygon#properties]]
+
+### [[jsMaps.api.removePolygon]] ([[jsMaps.api.init]] map,PolygonIds) ###
+Remove all polygon shapes, or remove specific polygon ids.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.removePolygon#constructor-details]]
