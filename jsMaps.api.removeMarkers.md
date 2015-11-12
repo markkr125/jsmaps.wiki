@@ -24,7 +24,7 @@ var map = jsMaps.api.init('#map','supplier',{
 });
 ```
 
-##### Removing spesific markers example:
+##### Removing specific markers example:
 ```javascript
 jsMaps.loader(function (){
 // Initialize the map on the "map" div with a given center and zoom
