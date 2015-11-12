@@ -29,6 +29,15 @@ This object represents a rectangle in geographical area, this area is defined by
 * [[Methods|jsMaps.api.bounds#methods]]
 * [[Properties|jsMaps.api.bounds#properties]]
 
+### [[jsMaps.api.infoWindow]] (options)  ###
+This class represents an information bubble bound to a position on the map. Often connected to a marker.
+##### Reference #####
+* [[Constructor|jsMaps.api.infoWindow#constructor-details]]
+* [[Options|jsMaps.api.infoWindow#options-1]]
+* [[Events|jsMaps.api.infoWindow#events]]
+* [[Methods|jsMaps.api.infoWindow#methods]]
+* [[Properties|jsMaps.api.infoWindow#properties]]
+
 ## Events ##
 ### [[jsMaps.api.attach_event]] (object,event,fn,once)  ###
 Adds the given listener function to the given event name for the given object instance. Returns an identifier for this listener that can be used with [[jsMaps.api.remove_event]].
