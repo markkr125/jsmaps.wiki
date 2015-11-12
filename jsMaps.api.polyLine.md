@@ -74,6 +74,9 @@ If set to true, the user can drag this shape over the map.
 #### setEditable (editable) 
 If set to true, the user can edit this shape by dragging the control points shown at the verticals and on each segment.
 
+#### getEditable () : {Boolean}
+Returns whether this shape can be edited by the user.
+
 #### setPath (Array [{lat: string, lng: string}]) 
 Set the shape path.
 
