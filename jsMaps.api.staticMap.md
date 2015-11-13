@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ [[Core Functions|API Reference#static-api]] ▸ **jsMaps.api.staticMap**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Static API|API Reference#static-api]] ▸ **jsMaps.api.staticMap**
 
 # jsMaps.api.staticMap #
 Generates a link to a static map image.
