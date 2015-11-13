@@ -80,7 +80,7 @@ Remove the marker from the map.
 
 ## Properties
 #### object
-Contains the backed's raw object, for example [google's own marker class](https://developers.google.com/maps/documentation/javascript/reference#Marker) that is used this mapping api.
+Contains the suppliers raw object, for example [google's own marker class](https://developers.google.com/maps/documentation/javascript/reference#Marker) that is used this mapping api.
 
 #### markerId
 The marker id. this is either set using the options, or generated automatically.
