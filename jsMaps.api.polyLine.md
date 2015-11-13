@@ -91,7 +91,7 @@ Removes this shape.
 
 ## Properties
 #### object
-Contains the backed's raw object, for example [google's own polyline class](https://developers.google.com/maps/documentation/javascript/reference#Polyline) that is used this mapping api.
+Contains the backend's raw object, for example [google's own polyline class](https://developers.google.com/maps/documentation/javascript/reference#Polyline) that is used this mapping api.
 
 #### polyLineId
 The shape id. this is either set using the options, or generated automatically.
