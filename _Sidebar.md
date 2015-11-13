@@ -1,6 +1,0 @@
-* [[API Reference]]
- * [[Core Functions|API Reference#core]]
- * [[Events|API Reference#events]]
- * [[Markers|API Reference#markers]]
- * [[Vectors|API Reference#vectors]]
- * [[Static API|API Reference#static-api]]
