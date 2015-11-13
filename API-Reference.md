@@ -30,7 +30,7 @@ This object represents a rectangle in geographical area, this area is defined by
 * [[Properties|jsMaps.api.bounds#properties]]
 
 ### [[jsMaps.api.infoWindow]] (options)  ###
-This class represents an information bubble bound to a position on the map. Often connected to a marker.
+This object represents an information bubble bound to a position on the map. Often connected to a marker.
 ##### Reference #####
 * [[Constructor|jsMaps.api.infoWindow#constructor-details]]
 * [[Options|jsMaps.api.infoWindow#options-1]]
