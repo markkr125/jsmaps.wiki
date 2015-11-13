@@ -102,7 +102,7 @@ Removes this shape.
 
 ## Properties
 #### object
-Contains the backed's raw object, for example [google's own [polygon class](https://developers.google.com/maps/documentation/javascript/reference#Polygon) that is used this mapping api.
+Contains the backend's raw object, for example [google's own [polygon class](https://developers.google.com/maps/documentation/javascript/reference#Polygon) that is used this mapping api.
 
 #### polygonId
 The shape id. this is either set using the options, or generated automatically.
