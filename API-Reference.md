@@ -118,3 +118,9 @@ Generates a link to a static map image.
 * [[Options|jsMaps.api.staticMap#options]]
 * [[Static Map Marker|jsMaps.staticMapMarker]]
 * [[jsMaps.staticMapPath]]
+
+### [[jsMaps.api.addressSearch]] (supplier,address,callback)  ###
+Use the mapping supplier's geocoding API to turn an address into map coordinates.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.addressSearch#constructor-details]]
