@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[API Reference]] ▸ [[Core Functions|API Reference#core-functions]] ▸ **jsMaps.api.init**
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Core Functions|API Reference#core]] ▸ **jsMaps.api.init**
 
 # jsMaps.api.init #
 Creates a new map inside of the given HTML container, which is typically a DIV element.
