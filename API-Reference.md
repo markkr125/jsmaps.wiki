@@ -110,7 +110,7 @@ Remove all polygon shapes, or remove specific polygon ids.
 * [[Constructor|jsMaps.api.removePolygon#constructor-details]]
 
 ## Static API ##
-### [[jsMaps.api.staticMap]] (provider,options,markers,path)  ###
+### [[jsMaps.api.staticMap]] (supplier,options,markers,path)  ###
 Generates a link to a static map image.
 
 ##### Reference #####
