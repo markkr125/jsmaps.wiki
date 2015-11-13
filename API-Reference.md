@@ -116,3 +116,5 @@ Generates a link to a static map image.
 ##### Reference #####
 * [[Constructor|jsMaps.api.staticMap#constructor-details]]
 * [[Options|jsMaps.api.staticMap#options]]
+* [[Static Map Marker|jsMaps.staticMapMarker]]
+* [[jsMaps.api.staticMapPath]]
