@@ -58,7 +58,7 @@ An array of multiple geocoder results.
 *(string)* The address as the mapping suppliers understood it.
 
 ##### _result_type_
-Address type, based on google's geocoder API, using similar types names and other mapping suppliers are mapped to these types.
+The address type, based on the list from [Google's geocoder API](https://developers.google.com/maps/documentation/geocoding/intro#Types), using similar types names. Other mapping suppliers are mapped to these types.
 Available types: 
 * **street_address -** indicates a precise street address.
 * **route -** indicates a named route (such as "US 101").
@@ -80,7 +80,7 @@ Available types:
 * **postal_code -** indicates a postal code as used to address postal mail within the country.
 * **natural_feature -** indicates a prominent natural feature.
 * **airport -** indicates an airport.
-* **park - ** indicates a named park.
+* **park -** indicates a named park.
 * **point_of_interest -** indicates a named point of interest. Typically, these "POI"s are prominent local entities that don't easily fit in another category, such as "Empire State Building" or "Statue of Liberty."
 
 ##### _partial_
