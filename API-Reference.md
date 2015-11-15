@@ -123,3 +123,4 @@ Use the mapping supplier's geocoding API to turn an address into map coordinates
 
 ##### Reference #####
 * [[Constructor|jsMaps.api.addressSearch#constructor-details]]
+* [[Response Object|jsMaps.api.addressSearch#response-object]]
