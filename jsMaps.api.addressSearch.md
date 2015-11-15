@@ -86,7 +86,7 @@ Available types:
 ##### _partial_
 *(boolean)* Indicates that the geocoder did not return an exact match for the original request, though it was able to match part of the requested address.
 
-##### [[_geometry_|#geometry-1]]
+##### [[_geometry_|jsMaps.api.addressSearch#geometry-1]]
 *(object)* Contains the geographic details about the results including the coordinates and the rectangle geographical area for this result.
 
 ### geometry ###
