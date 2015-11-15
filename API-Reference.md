@@ -1,6 +1,5 @@
 > [Wiki](Home) ▸ **API Reference**
 
-##### *** Work in progress *** #####
 ## jsMaps.loader ##
 The map can be loaded only after when the dom is ready, this function is simply wrapped arrowed that event.
 
