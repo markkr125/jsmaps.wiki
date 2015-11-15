@@ -58,7 +58,7 @@ An array of multiple geocoder results.
 *(string)* The address as the mapping suppliers understood it.
 
 ##### _result_type_
-The address type, based on the list from [Google's geocoder API](https://developers.google.com/maps/documentation/geocoding/intro#Types), using similar types names. Other mapping suppliers are mapped to these types.
+*(string)* The address type, based on the list from [Google's geocoder API](https://developers.google.com/maps/documentation/geocoding/intro#Types), using similar types names. Other mapping suppliers are mapped to these types.
 Available types: 
 * **street_address -** indicates a precise street address.
 * **route -** indicates a named route (such as "US 101").
@@ -84,9 +84,16 @@ Available types:
 * **point_of_interest -** indicates a named point of interest. Typically, these "POI"s are prominent local entities that don't easily fit in another category, such as "Empire State Building" or "Statue of Liberty."
 
 ##### _partial_
-Indicates that the geocoder did not return an exact match for the original request, though it was able to match part of the requested address.
+*(boolean)* Indicates that the geocoder did not return an exact match for the original request, though it was able to match part of the requested address.
 
-##### _geometry_
-Contains the geographic details about the results including the coordinates and a rectangle geographical area for this result.
+##### [[_geometry_|#geometry-1]]
+*(object)* Contains the geographic details about the results including the coordinates and the rectangle geographical area for this result.
 
 ### geometry ###
+##### _location_
+*(object)* The result location on the map, uses the following format:
+```javascript
+{lat: float,lng: float}
+``` 
+##### _view_port_
+*(object)* Contains the rectangle geographical area.
