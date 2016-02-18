@@ -108,6 +108,16 @@ Remove all polygon shapes, or remove specific polygon ids.
 ##### Reference #####
 * [[Constructor|jsMaps.api.removePolygon#constructor-details]]
 
+### [[jsMaps.api.circle]] ([[jsMaps.api.init]] map,options)  ###
+Draw a circle on the map.
+
+##### Reference #####
+* [[Constructor|jsMaps.api.circle#constructor-details]]
+* [[Options|jsMaps.api.circle#options]]
+* [[Events|jsMaps.api.circle#events]]
+* [[Methods|jsMaps.api.circle#methods]]
+* [[Properties|jsMaps.api.circle#properties]]
+
 ## Static API ##
 ### [[jsMaps.api.staticMap]] (supplier,options,markers,path)  ###
 Generates a link to a static map image.
