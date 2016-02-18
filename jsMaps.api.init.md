@@ -94,7 +94,7 @@ Toggle mouse scroll state, has limited backend supported.
 Get the current map center.
 #### setCenter(lat, lng)
 Update the map center.
-#### getBounds(lat, lng) : {[[jsMaps.api.bounds]]}
+#### getBounds() : {[[jsMaps.api.bounds]]}
 Get the current bounding rect for the current map view.
 #### getZoom()
 This method returns current zoom level.
