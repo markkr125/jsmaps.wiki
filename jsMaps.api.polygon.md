@@ -53,7 +53,7 @@ API Options, as documented [bellow](#options-1).
 #### paths
 *(array)* The ordered sequence of coordinates of the Polygon. 
 #### fillColor
--(string)* The filling color.
+*(string)* The filling color.
 #### fillOpacity
 *(float)* The fill opacity between 0.0 and 1.0.
 #### strokeColor
