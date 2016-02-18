@@ -35,6 +35,9 @@ API Options, as documented [bellow](#options-1).
 #### icon *(optional)*
 *(string)* Marker url, replace the suppliers default marker with this image.
 
+#### html *(optional)*
+*(string|DOM object)* A marker can be build a custom html string or a DOM object.
+
 #### title *(optional)*
 *(string)* Title to be displayed on hover.
 
