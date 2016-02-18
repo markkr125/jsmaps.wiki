@@ -108,6 +108,13 @@ Toggle the shape visibility.
 #### removeCircle ()
 Removes this shape.
 
+## Properties
+#### object
+Contains the backend raw object, for example [google's own [circle class](https://developers.google.com/maps/documentation/javascript/reference#Circle) that is used this mapping api.
+
+#### circleId
+The shape id. this is either set using the options, or generated automatically.
+
 ## Events
 #### dragstart
 This event is fired when the user starts dragging the shape.
