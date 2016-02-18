@@ -92,7 +92,7 @@ Toggle mouse scroll state, has limited backend supported.
 ## Methods
 #### getCenter() : {lat: map.lat, lng: map.lng}
 Get the current map center.
-#### setCenter(lat, lng)
+#### setCenter(lat, lng,transition)
 Update the map center.
 #### getBounds() : {[[jsMaps.api.bounds]]}
 Get the current bounding rect for the current map view.
@@ -102,6 +102,12 @@ This method returns current zoom level.
 Update the zoom level.
 #### fitBounds([[jsMaps.api.bounds]])  
 Sets the map to contain the given bounds.
+#### moveXY(x, y)  
+Changes the center of the map by the given distance in pixels.
+#### latLngToPoint(lat, lng) : {x: float, y: float}
+Map coordinates to pixels on the map.
+#### pointToLatLng(x, y) : {lat: float, lng: float}
+Turn pixels to map map coordinates.
 
 ## Properties
 #### object
