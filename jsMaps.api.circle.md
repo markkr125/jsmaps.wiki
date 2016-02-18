@@ -68,38 +68,6 @@ API Options, as documented [bellow](#options-1).
 #### circleId
 *(string)* Unique id for the circle, can be used for identifying removing specific circle for removal. If this is not set, a random id will be generated.
 
-
-        getBounds: function () {
-        },
-        getCenter: function () {
-        },
-        getDraggable: function () {
-        },
-        getEditable: function () {
-        },
-        getRadius: function () {
-        },
-        getVisible: function () {
-        },
-        setCenter: function (lat, lng) {
-        },
-        setDraggable: function (draggable) {
-        },
-        setEditable: function (editable) {
-        },
-        /**
-         *
-         * @param {jsMaps.MapStructure} map
-         */
-        setMap: function (map) {
-        },
-        setVisible: function (visible) {
-        },
-        setRadius: function (radius) {
-        },
-        removeCircle: function () {
-        }
-
 ## Methods
 #### getBounds () :  {[[jsMaps.api.bounds]]}
 Get the bounding rectangle for this object.
