@@ -82,6 +82,12 @@ Returns whether this shape can be edited by the user.
 #### getVisible () : {Boolean}
 Get the current visibility option.
 
+#### setStyle ([[jsMaps.VectorStyle]] options) 
+Update the style options.
+
+#### getStyle () : {[[jsMaps.VectorStyle]]}
+Get the current style options.
+
 #### setDraggable (flag) 
 If set to true, the user can drag this shape over the map.
 
