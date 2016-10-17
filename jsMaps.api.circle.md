@@ -84,6 +84,12 @@ Returns whether this shape can be edited by the user.
 #### getVisible () : {Boolean}
 Get the current visibility option.
 
+#### setStyle ([[jsMaps.VectorStyle]] options) 
+Update the style options.
+
+#### getStyle () : {[[jsMaps.VectorStyle]]}
+Get the current style options.
+
 #### getRadius () : {float}
 Get the length of the radius of the circle in meters.
 
