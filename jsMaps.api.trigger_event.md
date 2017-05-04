@@ -22,7 +22,7 @@ var map = jsMaps.api.init('#map','supplier',{
   // Trigger the click event when the loop ends
   for (i = 0; i < 10; i++) { 
      if (i == 10) {
-       jsMaps.api.trigger_event('map','click');
+       jsMaps.api.trigger_event(map,'click');
      }
   }
 });
